@@ -1,70 +1,66 @@
-# Getting Started with Create React App
+# Expense Tracker React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Overview
+The Expense Tracker React App is a web-based application that helps users track their daily expenses. It allows users to add expenses and view them in a list along with the total amount spent. The application focuses on simplicity and clarity, making it easy to understand spending patterns.
 
-## Available Scripts
+## Features
+- Add new expenses with amount and category
+- View a list of all added expenses
+- Automatically calculate total expenses
+- Clean and user-friendly interface
+- Real-time updates using React state
 
-In the project directory, you can run:
+Note: Expenses cannot be edited or modified once added.
 
-### `npm start`
+## Technologies Used
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Getting Started
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Prerequisites
+- Node.js
+- npm (Node Package Manager)
 
-### `npm test`
+### Installation
+1. Clone the repository:
+   git clone https://github.com/GovindgeriNandini/expense-tracker-react-app.git
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+2. Navigate to the project directory:
+   cd expense-tracker-react-app
 
-### `npm run build`
+3. Install dependencies:
+   npm install
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+4. Start the application:
+   npm start
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+The application will run at:
+http://localhost:3000
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Project Structure
+src/
+├── components/
+├── App.js
+├── index.js
+├── index.css
 
-### `npm run eject`
+## Learning Outcomes
+- Understanding of React components and hooks
+- Experience with state management for dynamic UI updates
+- Ability to build reusable components
+- Handling user input and application logic
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Future Enhancements
+- Add edit and delete functionality for expenses
+- Expense category filtering
+- Monthly and yearly expense summaries
+- Data persistence using localStorage or a database
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Author
+Govindgeri Nandini
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## License
+This project is created for learning and practice purposes.
